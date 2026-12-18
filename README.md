@@ -11,13 +11,6 @@
 
 ---
 
-## 🔥 Streak Stats
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=subash-2007&theme=tokyonight" />
-</p>
-
----
-
 ## 🎯 Current Focus
 - 🤖 AI Projects  
 - 🌐 Full Stack Development  
